@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Seeker Profile - HireSense AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="jobseeker-profile-page">
+    <div class="jobseeker-profile-card">
+        <h2>Job Seeker Profile</h2>
+        <p>Fill in your details to get personalized job matches.</p>
+        <form action="dashboard-jobseeker.html" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" class="form-control" required>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group gender-group">
+                <label for="gender">Gender</label>
+                <div class="gender-options">
+                    <label><input type="radio" name="gender" value="male" class="form-control"> Male</label>
+                    <label><input type="radio" name="gender" value="female" class="form-control"> Female</label>
+                    <label><input type="radio" name="gender" value="other" class="form-control"> Other</label>
+                </div>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" id="address" name="address" class="form-control" placeholder="Enter your address (optional)">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="state">State / Province</label>
+                <input type="text" id="state" name="state" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="zip">Postal / ZIP Code</label>
+                <input type="text" id="zip" name="zip" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="linkedin">LinkedIn Profile (URL)</label>
+                <input type="url" id="linkedin" name="linkedin" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="portfolio">Portfolio / Personal Website (URL)</label>
+                <input type="url" id="portfolio" name="portfolio" class="form-control">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="summary">Professional Summary</label>
+                <textarea id="summary" name="summary" rows="4" class="form-control" placeholder="Brief summary of your experience and goals"></textarea>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="skills">Skills (comma separated)</label>
+                <input type="text" id="skills" name="skills" class="form-control" placeholder="e.g., HTML, CSS, JavaScript, Project Management">
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="education">Education</label>
+                <textarea id="education" name="education" rows="4" class="form-control" placeholder="List your degrees, institutions, and graduation years"></textarea>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="experience">Work Experience</label>
+                <textarea id="experience" name="experience" rows="6" class="form-control" placeholder="List your previous jobs, responsibilities, and achievements"></textarea>
+            </div>
+            <div class="space"></div>
+            <div class="form-group">
+                <label for="resume">Upload Resume (PDF/DOCX)</label>
+                <div class="custom-file-upload">
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" class="file-input-hidden">
+                    <label for="resume" class="file-upload-button">Choose File</label>
+                    <span class="file-selected-name" id="file-selected-name">No file chosen</span>
+                </div>
+            </div>
+            <div class="space"></div>
+            <div class="form-group agreement-section">
+                <label class="agreement-label">
+                    <input type="checkbox" name="agree" class="form-control" required>
+                    I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="privacy-link">Privacy Policy</a>
+                </label>
+            </div>
+            <div class="space"></div>
+            <button type="submit" class="button">Save Profile</button>
+            <button type="button" class="skip-button" onclick="window.location.href='dashboard-jobseeker.html'">Skip for now</button>
+        </form>
+    </div>
+</body>
+</html>

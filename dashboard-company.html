@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Company Dashboard - HireSense AI</title>
+</head>
+<body class="company-dashboard-page">
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>HireSense AI</h2>
+                <p>Welcome, Tech Corp!</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard-company.html" class="active">Dashboard</a></li>
+                    <li><a href="#">Post Job</a></li>
+                    <li><a href="#">Applications</a></li>
+                    <li><a href="#">Company Profile</a></li>
+                    <li><a href="#">Messages</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <button class="toggle-btn" id="menuToggle" aria-label="Toggle menu">☰</button>
+                <h1>Company Dashboard</h1>
+                <div class="header-actions">
+                    <button class="button" id="postJobBtn">Post New Job</button>
+                    <button class="button" id="viewProfileBtn">Edit Profile</button>
+                </div>
+            </header>
+
+            <!-- Company Overview -->
+            <section class="company-overview">
+                <div class="overview-card">
+                    <div class="overview-header">
+                        <h2>Tech Corp</h2>
+                        <span class="badge">Technology • 50-200 employees</span>
+                    </div>
+                    <div class="overview-body">
+                        <p><strong>Industry:</strong> Software Development</p>
+                        <p><strong>Location:</strong> San Francisco, CA</p>
+                        <p><strong>Website:</strong> <a href="#" class="terms-link">techcorp.com</a></p>
+                        <p><strong>About:</strong> Innovative tech company building AI-powered solutions for businesses.</p>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Active Job Postings</h3>
+                        <p class="stat-number">3</p>
+                        <p>Currently accepting applications</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Applications</h3>
+                        <p class="stat-number">24</p>
+                        <p>Received this month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Interviews Scheduled</h3>
+                        <p class="stat-number">5</p>
+                        <p>Pending this week</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Hires Made</h3>
+                        <p class="stat-number">2</p>
+                        <p>Successful placements</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Applications -->
+            <section class="recent-applications">
+                <h2>Recent Applications</h2>
+                <div class="application-list">
+                    <!-- Application Item 1 -->
+                    <div class="application-item">
+                        <div class="application-header">
+                            <h3>Senior Software Engineer</h3>
+                            <span class="status status-applied">Applied</span>
+                        </div>
+                        <div class="application-body">
+                            <div class="applicant-info">
+                                <h4>Alex Johnson</h4>
+                                <p class="applicant-meta">Applied: May 20, 2026 • Experience: 5 years</p>
+                            </div>
+                            <div class="application-actions">
+                                <button class="button small-btn">View Profile</button>
+                                <button class="button small-btn outline-btn">Schedule Interview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Application Item 2 -->
+                    <div class="application-item">
+                        <div class="application-header">
+                            <h3>UX/UI Designer</h3>
+                            <span class="status status-interview">Interview</span>
+                        </div>
+                        <div class="application-body">
+                            <div class="applicant-info">
+                                <h4>Maria Garcia</h4>
+                                <p class="applicant-meta">Applied: May 18, 2026 • Experience: 3 years</p>
+                            </div>
+                            <div class="application-actions">
+                                <button class="button small-btn">View Portfolio</button>
+                                <button class="button small-btn outline-btn">Reschedule</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Application Item 3 -->
+                    <div class="application-item">
+                        <div class="application-header">
+                            <h3>Data Analyst</h3>
+                            <span class="status status-applied">Applied</span>
+                        </div>
+                        <div class="application-body">
+                            <div class="applicant-info">
+                                <h4>James Wilson</h4>
+                                <p class="applicant-meta">Applied: May 19, 2026 • Experience: 2 years</p>
+                            </div>
+                            <div class="application-actions">
+                                <button class="button small-btn">View Profile</button>
+                                <button class="button small-btn outline-btn">Schedule Interview</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="button load-more-btn">View All Applications</button>
+            </section>
+
+            <!-- Job Performance -->
+            <section class="job-performance">
+                <h2>Job Post Performance</h2>
+                <div class="job-list">
+                    <!-- Job Card 1 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>Senior Software Engineer</h3>
+                            <span class="job-badge">Active</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Location:</strong> San Francisco, CA (Remote)</p>
+                            <p><strong>Salary:</strong> $120,000 - $150,000</p>
+                            <p><strong>Posted:</strong> May 10, 2026</p>
+                            <p><strong>Applications:</strong> 8</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">View Applications</button>
+                            <button class="button small-btn outline-btn">Edit Job</button>
+                        </div>
+                    </div>
+
+                    <!-- Job Card 2 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>UX/UI Designer</h3>
+                            <span class="job-badge">Active</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Location:</strong> New York, NY (Hybrid)</p>
+                            <p><strong>Salary:</strong> $80,000 - $100,000</p>
+                            <p><strong>Posted:</strong> May 12, 2026</p>
+                            <p><strong>Applications:</strong> 5</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">View Applications</button>
+                            <button class="button small-btn outline-btn">Edit Job</button>
+                        </div>
+                    </div>
+
+                    <!-- Job Card 3 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>Data Analyst</h3>
+                            <span class="job-badge">Active</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Location:</strong> Chicago, IL (On-site)</p>
+                            <p><strong>Salary:</strong> $70,000 - $90,000</p>
+                            <p><strong>Posted:</strong> May 15, 2026</p>
+                            <p><strong>Applications:</strong> 11</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">View Applications</button>
+                            <button class="button small-btn outline-btn">Edit Job</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // JavaScript for dashboard interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            // Post job button
+            document.getElementById('postJobBtn').addEventListener('click', function() {
+                // In a real app, this would open a modal or redirect to job posting form
+                alert('Job posting form would open here');
+            });
+
+            // View profile button
+            document.getElementById('viewProfileBtn').addEventListener('click', function() {
+                // Redirect to company profile edit page
+                window.location.href = 'company-register.html'; // For demo, using register page
+            });
+
+            // Mobile menu toggle
+            const menuToggle = document.getElementById('menuToggle');
+            const sidebar = document.querySelector('.sidebar');
+            const mainContent = document.querySelector('.main-content');
+
+            menuToggle.addEventListener('click', function() {
+                sidebar.classList.toggle('collapsed');
+                mainContent.classList.toggle('shift');
+            });
+        });
+    </script>
+</body>
+</html>

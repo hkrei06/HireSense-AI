@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Seeker Dashboard - HireSense AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="jobseeker-dashboard-page">
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>HireSense AI</h2>
+                <p>Welcome, John Doe!</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard-jobseeker.html" class="active">Dashboard</a></li>
+                    <li><a href="jobseeker-register.html">Profile</a></li>
+                    <li><a href="#">Job Matches</a></li>
+                    <li><a href="#">Applications</a></li>
+                    <li><a href="#">Saved Jobs</a></li>
+                    <li><a href="#">Messages</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <button class="toggle-btn" id="menuToggle" aria-label="Toggle menu">☰</button>
+                <h1>Your Dashboard</h1>
+                <div class="header-actions">
+                    <button class="button" id="updateProfileBtn">Update Profile</button>
+                    <button class="button" id="uploadResumeBtn">Upload Resume</button>
+                </div>
+            </header>
+
+            <!-- Stats Overview -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Profile Completion</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <p>75% Complete</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Job Matches</h3>
+                    <p class="stat-number">12</p>
+                    <p>New matches this week</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Applications</h3>
+                    <p class="stat-number">5</p>
+                    <p>Submitted this month</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Messages</h3>
+                    <p class="stat-number">3</p>
+                    <p>Unread messages</p>
+                </div>
+            </div>
+
+            <!-- Job Matches Section -->
+            <section class="job-matches-section">
+                <h2>Recommended Jobs</h2>
+                <div class="job-list">
+                    <!-- Job Card 1 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>Senior Frontend Developer</h3>
+                            <span class="job-badge">Remote</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Company:</strong> Tech Innovations Inc.</p>
+                            <p><strong>Location:</strong> Remote (USA)</p>
+                            <p><strong>Salary:</strong> $90,000 - $120,000</p>
+                            <p><strong>Posted:</strong> 2 days ago</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">Apply Now</button>
+                            <button class="button small-btn outline-btn">Save Job</button>
+                        </div>
+                    </div>
+
+                    <!-- Job Card 2 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>UX/UI Designer</h3>
+                            <span class="job-badge">Hybrid</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Company:</strong> Design Studio XYZ</p>
+                            <p><strong>Location:</strong> New York, NY</p>
+                            <p><strong>Salary:</strong> $75,000 - $95,000</p>
+                            <p><strong>Posted:</strong> 1 week ago</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">Apply Now</button>
+                            <button class="button small-btn outline-btn">Save Job</button>
+                        </div>
+                    </div>
+
+                    <!-- Job Card 3 -->
+                    <div class="job-card">
+                        <div class="job-card-header">
+                            <h3>Project Manager</h3>
+                            <span class="job-badge">On-site</span>
+                        </div>
+                        <div class="job-card-body">
+                            <p><strong>Company:</strong> Global Solutions Corp</p>
+                            <p><strong>Location:</strong> Chicago, IL</p>
+                            <p><strong>Salary:</strong> $80,000 - $100,000</p>
+                            <p><strong>Posted:</strong> 3 days ago</p>
+                        </div>
+                        <div class="job-card-footer">
+                            <button class="button small-btn">Apply Now</button>
+                            <button class="button small-btn outline-btn">Save Job</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="button load-more-btn">View More Matches</button>
+            </section>
+
+            <!-- Application Status -->
+            <section class="application-section">
+                <h2>Application Status</h2>
+                <div class="application-list">
+                    <!-- Application Item 1 -->
+                    <div class="application-item">
+                        <div class="application-header">
+                            <h3>Senior Frontend Developer</h3>
+                            <span class="status status-applied">Applied</span>
+                        </div>
+                        <div class="application-body">
+                            <p><strong>Company:</strong> Tech Innovations Inc.</p>
+                            <p><strong>Applied:</strong> May 15, 2026</p>
+                            <p><strong>Status:</strong> Under Review</p>
+                        </div>
+                    </div>
+
+                    <!-- Application Item 2 -->
+                    <div class="application-item">
+                        <div class="application-header">
+                            <h3>UX/UI Designer</h3>
+                            <span class="status status-interview">Interview</span>
+                        </div>
+                        <div class="application-body">
+                            <p><strong>Company:</strong> Design Studio XYZ</p>
+                            <p><strong>Applied:</strong> May 10, 2026</p>
+                            <p><strong>Status:</strong> Interview Scheduled</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // Simple JavaScript for dashboard interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            // Update profile button
+            document.getElementById('updateProfileBtn').addEventListener('click', function() {
+                window.location.href = 'jobseeker-register.html';
+            });
+
+            // Upload resume button
+            document.getElementById('uploadResumeBtn').addEventListener('click', function() {
+                // In a real app, this would open file upload modal
+                alert('Resume upload functionality would be implemented here');
+            });
+
+            // Mobile menu toggle
+            const menuToggle = document.getElementById('menuToggle');
+            const sidebar = document.querySelector('.sidebar');
+            const mainContent = document.querySelector('.main-content');
+
+            menuToggle.addEventListener('click', function() {
+                sidebar.classList.toggle('collapsed');
+                mainContent.classList.toggle('shift');
+            });
+        });
+    </script>
+</body>
+</html>
